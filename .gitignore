@@ -1,0 +1,20 @@
+## Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform.tfvars
+*.tfvars
+# Local .terraform directories
+.terraform.lock.hcl
+
+# Ignore generated plan files
+*.tfplan
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+*.tf text eol=lf
+*.tfvars text eol=lf
+.terraform.lock.hcl text eol=lf
+terraform.tfstate -text
+terraform.tfstate.backup -text
+.terraform/** -text
